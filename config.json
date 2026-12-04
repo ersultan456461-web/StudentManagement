@@ -1,0 +1,8 @@
+{
+  "app_name": "MedCard",
+  "version": "1.0.0",
+  "clinic_name": "Медициналық орталық",
+  "welcome_message": "Жүйе жұмысқа дайын!",
+  "db_path": "data/medcard.db",
+  "log_path": "logs/app.log"
+}
