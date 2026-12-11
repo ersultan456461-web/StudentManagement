@@ -188,7 +188,7 @@ def update_diagnosis(conn: sqlite3.Connection, log_path: str) -> None:
         (new_diagnosis, new_doctor, updated_at, iin),
     )
     conn.commit()
-    print("Медициналық карта сәтті жаңартылды.")
+    print("Медициналық карта сәтті жаңартылды.Енді қосымшаға мүлде кірме")
     write_log(log_path, f"Карта жаңартылды (ЖСН: {iin}): {new_diagnosis}.")
 
 def delete_patient(conn: sqlite3.Connection, log_path: str) -> None:
